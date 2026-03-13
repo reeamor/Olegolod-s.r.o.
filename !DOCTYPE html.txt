@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Olegolode</title>
+</head>
+
+<body>
+<h1>Vítej na olegolode.store</h1>
+<p>Toto je můj testovací web.</p>
+
+<img src="obrazek.jpg" width="400">
+
+</body>
+</html>
